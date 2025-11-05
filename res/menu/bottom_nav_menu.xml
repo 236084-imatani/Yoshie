@@ -1,0 +1,18 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="ホーム" />
+    <item
+        android:id="@+id/nav_search"
+        android:icon="@drawable/ic_search"
+        android:title="提案" />
+    <item
+        android:id="@+id/nav_food"
+        android:icon="@drawable/ic_restaurant"
+        android:title="食事" />
+    <item
+        android:id="@+id/nav_user"
+        android:icon="@drawable/ic_person"
+        android:title="ユーザー" />
+</menu>
